@@ -1,7 +1,9 @@
 SeedVarianceEnhancer is also hosted at [https://civitai.com/models/2184867](https://civitai.com/models/2184867)
 
 ![cover](images/SeedVarianceEnhancer_cover.webp)
-[![demo video](./videos/SeedVarianceEnhancer_v2.2_demo_frame.webp)](./videos/SeedVarianceEnhancer_v2.2_demo_av1.webm_.mp4)
+
+https://github.com/user-attachments/assets/40ec8604-4d8e-4269-941d-a71f62644e46
+
 ![usage](./images/SeedVarianceEnhancer_usage_v2.0.webp)
 ![demo1](./images/SeedVarianceEnhancer_demo1.webp)
 ![demo2](./images/SeedVarianceEnhancer_demo2.webp)
